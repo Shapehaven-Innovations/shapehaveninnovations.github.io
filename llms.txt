@@ -27,6 +27,8 @@ ShapeHaven Innovations LLC is a small, independent team. Some apps are open sour
 - [Privacy Policy](https://shapehaveninnovations.com/privacy): how ShapeHaven handles data across its website and apps.
 - [ReturnIQ Privacy Policy](https://shapehaveninnovations.com/returniq-privacy): data handling for the ReturnIQ Shopify app.
 - [ReturnIQ Terms of Service](https://shapehaveninnovations.com/returniq-terms): terms governing ReturnIQ usage and billing.
+- [Roku Channels Privacy Policy](https://shapehaveninnovations.com/roku-privacy): data handling for ShapeHaven channels on Roku devices, including Funky Fireplace.
+- [Roku Channels Terms of Use](https://shapehaveninnovations.com/roku-terms): terms for using ShapeHaven channels on Roku devices, including Funky Fireplace.
 
 ## Optional
 

@@ -55,6 +55,8 @@ Field Notes from the lab: what we research, what we build, and what we learn fro
 - [Privacy Policy](https://shapehaveninnovations.com/privacy)
 - [ReturnIQ Privacy Policy](https://shapehaveninnovations.com/returniq-privacy)
 - [ReturnIQ Terms of Service](https://shapehaveninnovations.com/returniq-terms)
+- [Roku Channels Privacy Policy](https://shapehaveninnovations.com/roku-privacy)
+- [Roku Channels Terms of Use](https://shapehaveninnovations.com/roku-terms)
 
 ## Machine-readable resources
 
