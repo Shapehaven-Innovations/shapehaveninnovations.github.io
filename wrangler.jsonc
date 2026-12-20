@@ -2,6 +2,7 @@
   "name": "hub-site",
   "compatibility_date": "2026-12-20",
   "workers_dev": true,
+  "routes": [{ "pattern": "shapehaveninnovations.com/*", "zone_name": "shapehaveninnovations.com" }],
   "preview_urls": false,
   // Records which commit is live, so a deploy that silently stops can be detected.
   "build": {
