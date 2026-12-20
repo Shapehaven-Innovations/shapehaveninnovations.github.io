@@ -132,4 +132,5 @@ iOSInjectionProject/
 
 /docs
 
-# End of https://www.toptal.com/developers/gitignore/api/swift,macos
+# End of https://www.toptal.com/developers/gitignore/api/swift,macos.wrangler/
+version.txt
