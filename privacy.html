@@ -184,7 +184,7 @@
 
       <article class="legal-content">
         <h2>Privacy Policy</h2>
-        <p><strong>Last updated:</strong> November 29, 2026</p>
+        <p><strong>Last updated:</strong> December 23, 2026</p>
         <p>
           ShapeHaven Innovations LLC ("ShapeHaven," "we," "us," or "our") operates 
           this website (shapehaveninnovations.com) and one or more mobile applications 
@@ -229,7 +229,7 @@
         <p>Our mobile applications are designed with privacy as a core principle:</p>
         <ul>
           <li><strong>Local Storage Only:</strong> Any presets, configuration settings, or histories you create within our App(s) are stored locally on your device (e.g., using Apple's UserDefaults or local file storage). We do not transmit that content to the developer or to any server we operate.</li>
-          <li><strong>No Personal Data Collection:</strong> We do not collect personal information such as your name, email, location, or device identifiers. Some App features make the limited network requests described in Sections 1.3 and 1.4, and none of them send data to us.</li>
+          <li><strong>No Personal Data Collection:</strong> We do not collect personal information such as your name, email, location, or device identifiers. Some App features make the limited network requests described in Sections 1.3, 1.4 and 1.6. Only Nigiri requests files from a site we run, as Section 1.6 explains.</li>
           <li><strong>No Third-Party Analytics:</strong> We do not embed Firebase, Google Analytics, Mixpanel, or any other analytics frameworks in our App(s).</li>
           <li><strong>Device Diagnostics:</strong> Apple's iOS system may record basic diagnostic data or crash logs if you have enabled diagnostics & usage sharing. ShapeHaven does not access or view those logs - Apple's infrastructure handles them.</li>
         </ul>
@@ -273,10 +273,32 @@
           <li>For details on how Apple handles your purchase data, refer to Apple's Privacy Policy: <a href="https://www.apple.com/legal/privacy/resources/" target="_blank" rel="noopener">https://www.apple.com/legal/privacy/resources/</a></li>
         </ul>
 
+        <h3 id="nigiri">1.6 Nigiri Music Player</h3>
+        <p>Nigiri has no ads, no account, no analytics, and no third-party code that tracks you.</p>
+        <h4>What stays on your iPhone</h4>
+        <ul>
+          <li>Listening history, mood check-ins, and daily notes. The App never sends them to us or anyone else. They are part of your own device backup if you use one.</li>
+          <li>References to your own music files, with their titles and cover art. The files stay where you keep them.</li>
+          <li>A network log of the last 200 entries: the time, the server name, and whether the request was allowed. It also notes when you reset your mood.</li>
+        </ul>
+        <p>Delete listening history, in Settings, deletes your listening history, mood notes, and daily notes. It does not delete your playlists, Liked Songs, imported files, or the network log.</p>
+        <p>Deleting the App removes its files from your iPhone. The free listening time used and your Nigiri Plus status stay in the iPhone's Keychain, also after you reinstall. Data in your iCloud and in your device backups also stays.</p>
+        <h4>What syncs through your iCloud</h4>
+        <p>If you are signed in to iCloud, your playlists, Liked Songs, music languages, focus genres, and personal switches sync through your private iCloud database. We cannot read it. Apple runs iCloud under Apple's privacy policy.</p>
+        <h4>Which servers receive requests</h4>
+        <p>To show and play the free catalog, your iPhone connects to the servers below. Like any website you visit, each one sees your IP address and which file was requested.</p>
+        <ul>
+          <li><strong>nigiri.shapehaveninnovations.com:</strong> Our catalog list, credits, and hosted audio, delivered by Cloudflare. Cloudflare processes IP addresses to deliver files and protect the service. We do not use them to identify you or build a profile.</li>
+          <li><strong>archive.org (Internet Archive):</strong> Some tracks stream directly from it. The request carries the App's name and version and your iOS version. The Internet Archive's own privacy policy applies.</li>
+          <li><strong>Apple:</strong> Purchases, iCloud sync, and Apple system services.</li>
+        </ul>
+        <h4>Purchases and notifications</h4>
+        <p>Nigiri Plus is sold through Apple as a monthly or yearly subscription or a one-time purchase, as described in Section 1.5. The optional daily note is a notification made on your iPhone.</p>
+
         <h2>2. Data Retention & Server Information</h2>
         <h3>2.1 ShapeHaven's Servers</h3>
         <ul>
-          <li><strong>Data Location:</strong> We do not operate backend servers for our App(s), and we never receive your data. Network requests the App makes on your behalf (see Sections 1.3 and 1.4) go directly from your device to the services involved, not to us. (Our Roku channels are not Apps under this policy; each one is described in the <a href="/roku-privacy">Roku Channels Privacy Policy</a>. Funky Fireplace streams its videos from a Cloudflare-hosted site and does not collect personal information either.)</li>
+          <li><strong>Data Location:</strong> We do not operate servers that store personal data from our App(s). Network requests mDNSShark makes on your behalf (see Sections 1.3 and 1.4) go directly from your device to the services involved, not to us. Nigiri downloads its music catalog from a site we run on Cloudflare (see Section 1.6). (Our Roku channels are not Apps under this policy; each one is described in the <a href="/roku-privacy">Roku Channels Privacy Policy</a>. Funky Fireplace streams its videos from a Cloudflare-hosted site and does not collect personal information either.)</li>
           <li><strong>Data Retention:</strong> Since all user-generated data remains on your device, ShapeHaven has no server-side retention obligations.</li>
         </ul>
 
@@ -308,7 +330,7 @@
         <h3>4.1 Access & Deletion</h3>
         <ul>
           <li><strong>Your Data:</strong> Since we do not collect or store personal data on our servers, there is no personal information for us to access or delete.</li>
-          <li><strong>App Data:</strong> You can delete all data stored by our App(s) by uninstalling the application. This removes all locally stored settings, histories, and captures. You can also stop a capture at any time, and each new capture replaces the previous one.</li>
+          <li><strong>App Data:</strong> You can delete all data stored by our App(s) by uninstalling the application. This removes all locally stored settings, histories, and captures, except the Nigiri items listed in Section 1.6. You can also stop a capture at any time, and each new capture replaces the previous one.</li>
         </ul>
 
         <h3>4.2 Contact & Requests</h3>
