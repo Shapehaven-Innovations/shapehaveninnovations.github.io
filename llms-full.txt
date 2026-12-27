@@ -13,12 +13,6 @@ Hero: "Chase good problems." The lab observes things in the wild and fine-tunes 
 
 ## Products (live, in production)
 
-### ReturnIQ
-Shopify app for AI-powered returns management and analytics, helping merchants cut loss and streamline logistics.
-- Site: https://returniq.shapehaveninnovations.com/
-- Privacy policy: https://shapehaveninnovations.com/returniq-privacy
-- Terms of service: https://shapehaveninnovations.com/returniq-terms
-
 ### CondoGuard
 Property and condo management app for boards, owners, and residents.
 - Site: https://condoguard.app/
