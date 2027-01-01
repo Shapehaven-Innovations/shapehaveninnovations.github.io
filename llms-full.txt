@@ -18,7 +18,7 @@ Property and condo management app for boards, owners, and residents.
 - Site: https://condoguard.app/
 
 ### KavaCrawl
-Social app for discovering new places and people.
+Find kava bars near you and compare menus and prices. No account needed.
 - Site: https://kavacrawl.app/
 
 ### mDNSShark
